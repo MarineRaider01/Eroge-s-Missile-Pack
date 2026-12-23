@@ -1,4 +1,4 @@
-# ErogeWeaponPack — Nuclear Option Six-in-One Missile Weapon Pack
+# ErogeWeaponPack — Nuclear Option "Realistic" Missile Weapon Pack
 
 **3A Production: AI Code, AI Art, AI Text**  
 **Version 0.1.3**
